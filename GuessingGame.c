@@ -12,7 +12,8 @@ Write a C program that generates a random number between 1 and 20 and asks the u
 int main()
 {
     srand(time(NULL));
-    int targetNum = rand()%3+1;
+    int targetNum = rand()%15+1;
+    printf("%d\n",targetNum);
 
     int input;
     int temp = 0;
@@ -21,18 +22,20 @@ int main()
     printf("====================================================\n");
     while (temp <= 3)
     {
-     
+    
         printf("guess a number: ");
         scanf("%d",&input);
-
+        printf("====================================================\n");
         temp ++;
 
         if (input == targetNum)
         {
-            printf("congatilation you won! ");
+            printf("====================================================\n");
+            printf("congatilation you won! \n");
+            printf("====================================================\n");
             break;
         }
-        else printf("incorrect answer, try again!");
+        else printf("incorrect answer, try again!\n ");
     }
     
 }
